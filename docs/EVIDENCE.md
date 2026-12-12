@@ -19,7 +19,7 @@ July–December figures are descriptive only. Reserve model evaluation for A4 af
 
 ## Candidate fields
 
-Checked exact CSV headers and counted January–June labelled transactions with a nonblank value other than literal 0. This screen measures availability only. Investigate missing or zero values before choosing treatment.
+Checked exact CSV headers and counted January–June labelled transactions with a nonblank value other than literal 0. This screen measures availability only. See the field-specific rules in [decisions](DECISIONS.md).
 
 | PLUTO field | Dictionary page | Available / 3,750 | Example |
 |---|---:|---:|---|
@@ -27,10 +27,10 @@ Checked exact CSV headers and counted January–June labelled transactions with 
 | bldgclass | 18 | 3,750 | A5 |
 | lotarea | 21 | 3,750 | 1,800 sq ft |
 | bldgarea | 22 | 3,733 | 1,224 sq ft |
-| unitsres | 29 | 3,733 | 1 |
+| unitstotal | 29 | 3,733 | 1 |
 | yearbuilt | 35 | 3,733 | 1945 |
 
-Example from PLUTO address **19-48 81 STREET**, Queens, NY 11370. Exactly one QN record matched that address and ZIP. A proposed date of 2025-05-15 gives a year-based building age of 80. See A3.md for the approved candidates and illustrative response.
+Example from PLUTO address **19-48 81 STREET**, Queens, NY 11370. Exactly one QN record matched that address and ZIP. Verified version 24v2 and BBL 4009490034. Building area 1,224 divided by one total unit gives 1,224 sq ft per unit. A proposed date of 2025-05-15 gives a year-based building age of 80. See A3.md for the approved candidates and illustrative response.
 ## Repeat sales · development period
 
 Grouped the 3,750 labelled January–June transactions by Queens block and lot. Found 3,678 lots, including 51 with sales on multiple dates. Four rows shared a lot and date with an earlier row in the count. A shared lot and date alone cannot establish duplication.
@@ -41,7 +41,7 @@ Compared all 21 workbook columns for the four matching lot/date pairs in the lab
 
 ### Lot area · January–June labelled rows
 
-Across 3,750 rows, PLUTO lotarea ranged from 699 to 12,253,428 sq ft. Median 2,837 and inclusive 99th percentile about 12,178. Rechecked the maximum in PLUTO 24v2, Queens block 16350 lot 400. The record shows 1,887 residential units. This is a lot-level measure. Investigate whether it represents the property being sold before deciding on treatment.
+Across 3,750 rows, PLUTO lotarea ranged from 699 to 12,253,428 sq ft. Median 2,837 and inclusive 99th percentile about 12,178. Rechecked the maximum in PLUTO 24v2, Queens block 16350 lot 400. The record shows 1,887 residential units. This is a lot-level measure. Retain plausible extremes and flag parcel-level values for review.
 
 ### Outlier review · development data only
 
@@ -81,3 +81,14 @@ January–June labelled sales with positive building area, positive total units 
 | Building age and area per total unit | −0.120 | −0.108 |
 
 Rounded to three decimals. The two unit fields can differ even with a rounded correlation of 1.000. Large parcels can strongly affect raw linear correlations. These descriptive checks do not establish predictive value. Repeat any learned selection inside training folds only.
+
+### Prediction-time source check
+
+- Scanned pluto_24v2.csv by exact header names. The example uses borough, address and zipcode for matching. Its version, bbl, bldgclass, lotarea, bldgarea, unitstotal and yearbuilt came from the same row. May 2024 predates the proposed 2025 sale. This checks one exact match, without estimating citywide lookup coverage.
+- Both annual workbooks have SALE PRICE at T7. Use actual prices for historical comparisons and labels only. The target price is unavailable at prediction time.
+
+### Download fingerprints (SHA-256)
+
+- 2024_queens.xlsx — `2a4dd2e74b663a5326463a1caa60b69c8a88164600e2c62f2992121a61a128b4`
+- 2025_queens.xlsx — `98fd6174560c1d4f8e8c2ac7cf39f5125cb6f90ffd678bf19c18f28c83fe1164`
+- nyc_pluto_24v2_csv.zip — `10d784eb19ef42d8158b6e5be2e52eac493278e92aa92da9ada5f2c28b8c959e`

@@ -77,3 +77,10 @@ For later decisions record the date, student's choice, reason and evidence. Reco
 - Student chose class 1 probabilities for ranking. Use the arithmetic mean of three validation ROC AUCs for grid search and model selection. Save each fold score for consistency checks.
 - Compare against prior-only AUC 0.50 within each fold. Both classes occur in all three validation months per [monthly counts](EVIDENCE.md). This is a mathematical expectation, not a measured run.
 - Report Brier score for probability error and a confusion matrix at the initial fixed 0.50 threshold for false positives and false negatives. Never adjust settings or threshold from July–December results.
+
+## 2026-12-11 · Drift and explainability
+
+- Student chose conceptual monthly monitoring. Compare incoming numeric features with fixed development PSI bins. Track average predicted probability and proportion classified positive to detect changes in the properties agents prioritize.
+- Check ROC AUC and Brier score when enough verified outcomes have valid labels and both classes are represented. Investigate persistent changes before considering retraining.
+- In A4 explain the selected model’s class 1 probabilities with SHAP. Use representative development data for the background. Explain individual contributions in plain language and summarize overall feature influence. Contributions describe the model without establishing causation.
+- Keep production monitoring conceptual unless explicitly required. No dashboard or automatic retraining.
