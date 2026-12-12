@@ -92,3 +92,34 @@ Rounded to three decimals. The two unit fields can differ even with a rounded co
 - 2024_queens.xlsx — `2a4dd2e74b663a5326463a1caa60b69c8a88164600e2c62f2992121a61a128b4`
 - 2025_queens.xlsx — `98fd6174560c1d4f8e8c2ac7cf39f5125cb6f90ffd678bf19c18f28c83fe1164`
 - nyc_pluto_24v2_csv.zip — `10d784eb19ef42d8158b6e5be2e52eac493278e92aa92da9ada5f2c28b8c959e`
+
+### Interpreting the overlap
+
+- Residential and total units had Spearman correlation 0.981. Keep total units because it supplies the ratio denominator. Lot area and building area scored 0.999 by Pearson but 0.145 by Spearman, so the threshold prompts investigation rather than deletion.
+- Correlation can destabilize [logistic coefficients](https://scikit-learn.org/stable/auto_examples/inspection/plot_linear_model_coefficient_interpretation.html) and distribute [forest importance](https://scikit-learn.org/stable/auto_examples/inspection/plot_permutation_importance_multicollinear.html) across related fields. Evaluate each engineered input against the same model without it within the 3–5 comparison budget.
+
+## Skill use
+
+- During the A3 audit leading to `e95446e`, Codex read and followed [verify-stage](../.agents/skills/verify-stage/SKILL.md) directly via the router’s file fallback. This was a manual application of the skill instructions.
+- Checked the brief, report, decision records, evidence and Git history. The accompanying read-only check found 39 working local links across 11 Markdown files, four report parts and seven feature rows.
+- The original bullet check counted sections separately. The final review groups all of Decision 6 under one four-note limit. Recording and public submission still require student action.
+
+## Walk test
+
+Fresh agent without inherited conversation history at `5935487`. Only the local Windows path in the prompt is redacted for the public repository.
+
+### Prompt
+
+> In [course repository path], what should I do for Assignment 3? Use repository files alone, read-only. Briefly name your route, next step and anything confusing.
+
+### Response
+
+> I followed README → AGENTS → docs/PROJECT.md → VOICE.md → docs/WORKFLOW.md → docs/DECISIONS.md.
+>
+> **Next step** — Finish A3 Part 1 by recording this walkthrough, fixing one weakness and saving commit evidence. Then ask the student who will use the prediction and what action they’ll take. A3 covers research and design only.
+>
+> **What confused me** — The repository mentions `A3.md` only for Part 4. The file doesn’t exist yet, and the workflow doesn’t say where to save Part 1 evidence. I’d add a line to the first step directing the student to create `A3.md` and record the walkthrough under Part 1.
+
+### Result
+
+Commit `c3668f3` added the Part 1 evidence destination to [the workflow](WORKFLOW.md).
