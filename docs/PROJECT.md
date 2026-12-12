@@ -2,7 +2,7 @@
 
 ## Resume
 
-A3 Part 2 · Understand. The [walk test](../A3.md) and [data checks](EVIDENCE.md) are recorded. Both skills passed structural validation. Student chose pre-listing review by agents with both probability and class. A3.md includes an illustrative response. Next decide how to represent repeat transactions using the development counts in EVIDENCE.md. Then proceed to research decisions. Parts 2–4 and recording remain open.
+A3 Part 3 · Design. [Parts 1 and 2](../A3.md) cover the fresh walk, agent review use case, illustrative response and transaction rule. Both skills passed structural validation. [Data checks](EVIDENCE.md) include class shares and four same-day pairs with different addresses and prices. Next settle the models and benchmark with the student. Research decisions, feature selection, final audit and recording remain open.
 
 ## Evidence
 

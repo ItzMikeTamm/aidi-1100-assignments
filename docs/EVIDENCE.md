@@ -34,3 +34,7 @@ Example from PLUTO address **19-48 81 STREET**, Queens, NY 11370. Exactly one QN
 ## Repeat sales · development period
 
 Grouped the 3,750 labelled January–June transactions by Queens block and lot. Found 3,678 lots, including 51 with sales on multiple dates. Four rows shared a lot and date with an earlier row in the count. A shared lot and date alone cannot establish duplication.
+
+### Same-day review
+
+Compared all 21 workbook columns for the four matching lot/date pairs in the labelled development period. In the 2025 workbook the row pairs were 3453/3459, 3467/3491, 3476/3518 and 3481/3498. Each differed only in ADDRESS (I) and SALE PRICE (T). No exact duplicates among these pairs. The workbook alone does not establish whether each represents a distinct transfer. Retained all for descriptive counts.

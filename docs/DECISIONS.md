@@ -13,3 +13,9 @@ For later decisions record the date, student's choice, reason and evidence. Reco
 - Student chose real estate agents prioritizing properties for closer pricing analysis before listing.
 - Return both class and probability. The class flags likely above-median sales and the probability helps agents decide which properties to investigate first.
 - The prediction supports professional judgement. A detailed valuation remains necessary.
+
+## 2026-12-11 · Training row
+
+- Student chose one row per genuine eligible labelled transaction. Keep repeat sales because each date has its own comparison window.
+- Investigate suspected duplicates separately. See [development checks](EVIDENCE.md).
+- Restrict historical inputs to information available before the sale date. Fit preprocessing and models within each earlier training period before validating on later dates. Keep each date together.
