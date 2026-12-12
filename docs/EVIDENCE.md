@@ -38,3 +38,7 @@ Grouped the 3,750 labelled January–June transactions by Queens block and lot. 
 ### Same-day review
 
 Compared all 21 workbook columns for the four matching lot/date pairs in the labelled development period. In the 2025 workbook the row pairs were 3453/3459, 3467/3491, 3476/3518 and 3481/3498. Each differed only in ADDRESS (I) and SALE PRICE (T). No exact duplicates among these pairs. The workbook alone does not establish whether each represents a distinct transfer. Retained all for descriptive counts.
+
+### Lot area · January–June labelled rows
+
+Across 3,750 rows, PLUTO lotarea ranged from 699 to 12,253,428 sq ft. Median 2,837 and inclusive 99th percentile about 12,178. Rechecked the maximum in PLUTO 24v2, Queens block 16350 lot 400. The record shows 1,887 residential units. This is a lot-level measure. Investigate whether it represents the property being sold before deciding on treatment.
