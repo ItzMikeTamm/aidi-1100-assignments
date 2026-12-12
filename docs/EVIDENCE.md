@@ -48,3 +48,17 @@ Across 3,750 rows, PLUTO lotarea ranged from 699 to 12,253,428 sq ft. Median 2,8
 - Of 3,750 labelled sales, 19 matched the same 12,253,428 sq ft lot above. PLUTO describes a whole parcel, so the area may describe many homes together.
 - 17 rows had yearbuilt = 0. All 17 also showed zero bldgarea and unitsres. The PLUTO 24v2 dictionary (p. 35) identifies zero or null construction years as unknown. The other fields require separate interpretation.
 - Highest price seen in an eligible comparison window was $14 million. For ZIP 11101 on January 16, 2025, the preceding 12 months included 22 comparisons and their median was $1,495,000. This verifies the recorded amount, not the nature of the transfer.
+
+### Development months
+
+Grouped labelled sales by sale date month using the same eligibility and prior-window rules above. Counts include repeat transactions.
+
+| 2025 | Labelled | Above median |
+|---|---:|---:|
+| January | 641 | 340 |
+| February | 592 | 302 |
+| March | 587 | 326 |
+| April | 629 | 347 |
+| May | 662 | 364 |
+| June | 639 | 351 |
+| Total | 3,750 | 2,030 |

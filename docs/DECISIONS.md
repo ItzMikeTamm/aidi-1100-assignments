@@ -36,3 +36,10 @@ For later decisions record the date, student's choice, reason and evidence. Reco
 
 - Student chose the natural class distribution for both models. The January–June split of 54.1% positive and 45.9% negative gives ample examples of both outcomes.
 - Skip synthetic examples that could mix incompatible property categories and avoid discarding real transactions. Start without class weights to avoid shifting probability estimates. Monitor both classes during A4 validation.
+
+## 2026-12-11 · Outliers and missing values
+
+- Student approved retaining plausible extreme lot areas with model-specific transformations. Investigate errors individually without automatic caps or deletions. See [development evidence](EVIDENCE.md).
+- Follow each PLUTO 24v2 field definition. For yearbuilt only, treat null or zero as unknown and fill with the median known construction year from the training fold before calculating age if used. Check other zeros independently.
+- Keep all eligible high-priced comparisons because their magnitude has limited influence on the median and removing them may change labels.
+- Apply shared field rules in training and serving. Save the final development-fitted imputer with the pipeline and reuse it unchanged at prediction time.
