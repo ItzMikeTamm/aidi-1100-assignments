@@ -8,3 +8,8 @@
 - Use the resume block in PROJECT.md for the handoff. Keep reviews at milestones.
 
 For later decisions record the date, student's choice, reason and evidence. Record any revision beside the earlier choice.
+## 2026-12-11 · User, action and outputs
+
+- Student chose real estate agents prioritizing properties for closer pricing analysis before listing.
+- Return both class and probability. The class flags likely above-median sales and the probability helps agents decide which properties to investigate first.
+- The prediction supports professional judgement. A detailed valuation remains necessary.

@@ -2,7 +2,7 @@
 
 ## Resume
 
-A3 Part 2 · Understand. The [walk test](../A3.md) and [data checks](EVIDENCE.md) are recorded. Both skills passed structural validation. Next ask which user and action to support. Candidate idea only — a Queens listing agent deciding which homes warrant a closer pricing review. Then discuss class and probability, example response and repeated sales. Parts 2–4 and recording remain open.
+A3 Part 2 · Understand. The [walk test](../A3.md) and [data checks](EVIDENCE.md) are recorded. Both skills passed structural validation. Student chose pre-listing review by agents with both probability and class. A3.md includes an illustrative response. Next decide how to represent repeat transactions using the development counts in EVIDENCE.md. Then proceed to research decisions. Parts 2–4 and recording remain open.
 
 ## Evidence
 
