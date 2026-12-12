@@ -14,7 +14,7 @@ Save Parts 1–4 in root [A3.md](../A3.md). Under Part 1 include the tested comm
 ## [A4](https://github.com/bipin-a/aidi-1100-2026/blob/main/Assignments/Assignment4.md) · Design, implement, verify
 
 - Write spec and acceptance counts before code. Rebuild from raw inputs in one command. Explain count discrepancies. Isolate the shared lot/date feature module.
-- Test boundary cases first. Benchmark then compare at least two models in 3–5 saved single-change runs. Save expectations before runs, configs and results. Tune chronologically on January–June only.
+- Test boundary cases first. Benchmark then compare at least two models in 3–5 saved single-change runs. Save expectations before runs, configs and results. Tune chronologically on January–June only. Check performance for both classes in validation.
 - Lock choice before one final holdout score. Explain predictions, split shifts and revisions. Save and reload the full fitted preprocessing and model pipeline, metadata (version, training dates, PLUTO version, ordered features, threshold if applicable) and one exact raw example with features and prediction.
 
 ## [A5](https://github.com/bipin-a/aidi-1100-2026/blob/main/Assignments/Assignment5.md) · Design, implement, verify, deploy

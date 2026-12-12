@@ -31,3 +31,8 @@ For later decisions record the date, student's choice, reason and evidence. Reco
 - Apply log1p first to suitable highly skewed, non-negative area fields for Logistic Regression, then standardize numeric features for comparable scales. Keep original numeric scales for Random Forest because splits use order. Neither requires normal inputs.
 - Learn category lists, scaling and other fitted steps on each training fold only. Apply them unchanged to its validation rows. Save the final fitted pipeline for A5 so serving uses the same transformations.
 - Investigate unusual lot areas at the outlier checkpoint. Size alone does not justify exclusion.
+
+## 2026-12-11 · Class balance
+
+- Student chose the natural class distribution for both models. The January–June split of 54.1% positive and 45.9% negative gives ample examples of both outcomes.
+- Skip synthetic examples that could mix incompatible property categories and avoid discarding real transactions. Start without class weights to avoid shifting probability estimates. Monitor both classes during A4 validation.
