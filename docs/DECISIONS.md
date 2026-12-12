@@ -57,3 +57,10 @@ For later decisions record the date, student's choice, reason and evidence. Reco
 - Student approved lot-wide building area per total unit to distinguish similarly sized buildings with different unit counts. Include non-residential units. Avoid interpreting the ratio as the living area of a specific home.
 - For missing inputs or nonpositive unit counts, mark the ratio missing and use the training-fold median defined ratio. Follow field-specific rules for zeros.
 - Share both calculations between A4 and A5 with fitted imputation values. Evaluate each candidate in A4 chronological validation before claiming a benefit.
+
+## 2026-12-11 · Feature selection and PCA
+
+- Student approved the seven [Part 4 candidates](../A3.md) including PLUTO bldgclass. Exclude the sales workbook building class from features. Total units covers the ratio denominator and avoids duplicating residential units (Spearman 0.981).
+- Investigate absolute Pearson or Spearman correlations ≥ 0.90. No automatic removal. Fit any learned filtering inside training folds only. [January–June evidence](EVIDENCE.md) is descriptive.
+- Prefer simpler sets at effectively equivalent chronological performance. Count feature comparisons within A4’s 3–5 controlled comparisons after the benchmark. Record expectations before each run. Never use the holdout for filtering or selection.
+- Skip PCA for interpretability unless consistent, meaningful validation gains justify complexity.

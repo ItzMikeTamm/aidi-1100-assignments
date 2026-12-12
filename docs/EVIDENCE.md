@@ -30,7 +30,7 @@ Checked exact CSV headers and counted January–June labelled transactions with 
 | unitsres | 29 | 3,733 | 1 |
 | yearbuilt | 35 | 3,733 | 1945 |
 
-Example from PLUTO address **19-48 81 STREET**, Queens, NY 11370. Exactly one QN record matched that address and ZIP. A proposed date of 2025-05-15 gives a year-based building age of 80. The feature list and response design await student decisions.
+Example from PLUTO address **19-48 81 STREET**, Queens, NY 11370. Exactly one QN record matched that address and ZIP. A proposed date of 2025-05-15 gives a year-based building age of 80. See A3.md for the approved candidates and illustrative response.
 ## Repeat sales · development period
 
 Grouped the 3,750 labelled January–June transactions by Queens block and lot. Found 3,678 lots, including 51 with sales on multiple dates. Four rows shared a lot and date with an earlier row in the count. A shared lot and date alone cannot establish duplication.
