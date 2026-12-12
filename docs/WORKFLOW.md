@@ -1,0 +1,26 @@
+# Phase checks
+
+Use the linked official brief for the full questions. At each transition verify the output before advancing.
+
+## [A3](https://github.com/bipin-a/aidi-1100-2026/blob/main/Assignments/Assignment3.md) · Understand, design, verify
+
+1. Verify Part 1 with a history-free agent in the repository. Ask what to do for A3. Save its observations, a resulting improvement and commit evidence.
+2. Understand the user's action and output needs. Check a real PLUTO address, illustrative 2025 request and response, row meaning and repeated lots.
+3. Design with student decisions on all nine research areas. Check actual class share and sources. Limit exploration to descriptive checks. No training pipeline, model code or serving.
+4. Verify at least five features with exact fields, transformations and address/date lookup. Explain one excluded sales column. Audit all four parts against the rubric.
+
+## [A4](https://github.com/bipin-a/aidi-1100-2026/blob/main/Assignments/Assignment4.md) · Design, implement, verify
+
+- Write spec and acceptance counts before code. Rebuild from raw inputs in one command. Explain count discrepancies. Isolate the shared lot/date feature module.
+- Test boundary cases first. Benchmark then compare at least two models in 3–5 saved single-change runs. Save expectations before runs, configs and results. Tune chronologically on January–June only.
+- Lock choice before one final holdout score. Explain predictions, split shifts and revisions. Reload model, metadata (version, training dates, PLUTO version, ordered features, threshold if applicable) and one exact raw example with features and prediction.
+
+## [A5](https://github.com/bipin-a/aidi-1100-2026/blob/main/Assignments/Assignment5.md) · Design, implement, verify, deploy
+
+- Specify exact success and error examples first. Validate imports, log rejects with reasons, prove repeat loads avoid duplication. Justify storage and update plan.
+- Extend assignment2.py. Validate address/date, resolve zero, one or many lots, import A4 feature code and model. Return probability, class, BBL and versions.
+- Test saved-example parity, valid response, missing/ambiguous address, invalid date, rejected record and rerun. Verify Docker build and run. Explain packaging.
+
+## Submission check
+
+Public course repo after permission. Jot notes only, up to four per decision. Review decisions, verification, working deliverable and explanation (30/30/20/20). Separate unscripted face, voice and screen recording, maximum 10 minutes for A3/A4 and 8 for A5.

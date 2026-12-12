@@ -1,0 +1,10 @@
+# Student decisions
+
+## 2026-12-11 · Harness
+
+- Student specified the supported Queens track and approved the existing course repository for A3–A5.
+- Draft proposed a router, README, living brief, glossary, choices, phase checks and one verification skill.
+- Student requested a dedicated VOICE.md, a callable domain-modelling skill and a lightweight handoff. Keep explanations simple, resolve ambiguity early and save usage between sessions.
+- Use the resume block in PROJECT.md for the handoff. Keep reviews at milestones.
+
+For later decisions record the date, student's choice, reason and evidence. Record any revision beside the earlier choice.
