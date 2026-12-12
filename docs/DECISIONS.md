@@ -71,3 +71,9 @@ For later decisions record the date, student's choice, reason and evidence. Reco
 - Logistic Regression C = [0.01, 0.1, 1, 10]. Random Forest n_estimators = [100, 200], max_depth = [5, 10, None], min_samples_leaf = [1, 5]. One pass for one feature set is (4 + 12) × 3 = 48 fold fits, excluding refits and any repeated searches.
 - Use the Decision 8 primary metric with the approved expanding windows. Refit preprocessing and feature filtering inside every training fold. July–December stays outside tuning and selection.
 - Save each configuration with the fixed forest seed, bounded parallelism, grids, folds, features and scoring rule. Each of the 3–5 comparisons after the benchmark asks one question and changes one factor. Save the expectation before each run. Track internal search fits separately.
+
+## 2026-12-11 · Evaluation metrics
+
+- Student chose class 1 probabilities for ranking. Use the arithmetic mean of three validation ROC AUCs for grid search and model selection. Save each fold score for consistency checks.
+- Compare against prior-only AUC 0.50 within each fold. Both classes occur in all three validation months per [monthly counts](EVIDENCE.md). This is a mathematical expectation, not a measured run.
+- Report Brier score for probability error and a confusion matrix at the initial fixed 0.50 threshold for false positives and false negatives. Never adjust settings or threshold from July–December results.
