@@ -24,3 +24,10 @@ For later decisions record the date, student's choice, reason and evidence. Reco
 
 - Student chose Logistic Regression for interpretability and Random Forest for complex relationships. Both support probability and class outputs.
 - Compare both with DummyClassifier(strategy="prior") to check for improvement beyond class proportions. Fit it anew on each chronological fold's training labels only. It reports the training class proportions and predicts the most frequent class.
+
+## 2026-12-11 · Preprocessing
+
+- Student chose one-hot ZIP and building class for both models. Ignore unseen categories so a new code gives all zeros for that field without imposing a numeric order.
+- Apply log1p first to suitable highly skewed, non-negative area fields for Logistic Regression, then standardize numeric features for comparable scales. Keep original numeric scales for Random Forest because splits use order. Neither requires normal inputs.
+- Learn category lists, scaling and other fitted steps on each training fold only. Apply them unchanged to its validation rows. Save the final fitted pipeline for A5 so serving uses the same transformations.
+- Investigate unusual lot areas at the outlier checkpoint. Size alone does not justify exclusion.

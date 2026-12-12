@@ -2,7 +2,7 @@
 
 ## Resume
 
-A3 Part 3 · Design. [Parts 1 and 2](../A3.md) cover the fresh walk, agent review use case, illustrative response and transaction rule. Both skills passed structural validation. [Data checks](EVIDENCE.md) include class shares and four same-day pairs with different addresses and prices. Student chose Logistic Regression, Random Forest and a training-fold-only prior benchmark. Next decide preprocessing. Review the lot-area maximum at the outlier checkpoint. Research decisions, feature selection, final audit and recording remain open.
+A3 Part 3 · Design. [Parts 1 and 2](../A3.md) cover the fresh walk, agent review use case, illustrative response and transaction rule. Both skills passed structural validation. [Data checks](EVIDENCE.md) include class shares and four same-day pairs with different addresses and prices. Student chose Logistic Regression, Random Forest and a training-fold-only prior benchmark. Preprocessing approved in [decisions](DECISIONS.md). Next decide class balance using January–June counts. Review the lot-area maximum at the outlier checkpoint. Research decisions, feature selection, final audit and recording remain open.
 
 ## Evidence
 
