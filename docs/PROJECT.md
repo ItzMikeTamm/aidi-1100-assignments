@@ -2,7 +2,7 @@
 
 ## Resume
 
-A3 Part 1 · Verify the harness. Initial design approved and adjusted. Next action is the independent walk test. Record the route and fix one weakness before Part 2. First open design decision is who will use the prediction.
+A3 Part 2 · Understand. The [walk test](../A3.md) and [data checks](EVIDENCE.md) are recorded. Both skills passed structural validation. Next ask which user and action to support. Candidate idea only — a Queens listing agent deciding which homes warrant a closer pricing review. Then discuss class and probability, example response and repeated sales. Parts 2–4 and recording remain open.
 
 ## Evidence
 

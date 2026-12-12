@@ -4,6 +4,8 @@ Use the linked official brief for the full questions. At each transition verify 
 
 ## [A3](https://github.com/bipin-a/aidi-1100-2026/blob/main/Assignments/Assignment3.md) · Understand, design, verify
 
+Save Parts 1–4 in root [A3.md](../A3.md). Under Part 1 include the tested commit, prompt, route, finding and resulting change.
+
 1. Verify Part 1 with a history-free agent in the repository. Ask what to do for A3. Save its observations, a resulting improvement and commit evidence.
 2. Understand the user's action and output needs. Check a real PLUTO address, illustrative 2025 request and response, row meaning and repeated lots.
 3. Design with student decisions on all nine research areas. Check actual class share and sources. Limit exploration to descriptive checks. No training pipeline, model code or serving.
