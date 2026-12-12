@@ -64,3 +64,10 @@ For later decisions record the date, student's choice, reason and evidence. Reco
 - Investigate absolute Pearson or Spearman correlations ≥ 0.90. No automatic removal. Fit any learned filtering inside training folds only. [January–June evidence](EVIDENCE.md) is descriptive.
 - Prefer simpler sets at effectively equivalent chronological performance. Count feature comparisons within A4’s 3–5 controlled comparisons after the benchmark. Record expectations before each run. Never use the holdout for filtering or selection.
 - Skip PCA for interpretability unless consistent, meaningful validation gains justify complexity.
+
+## 2026-12-11 · Hyperparameter tuning
+
+- Student approved exhaustive grid search for a small dataset and search space on the available laptop (28 logical processors, about 32 GB RAM). Runtime remains unmeasured.
+- Logistic Regression C = [0.01, 0.1, 1, 10]. Random Forest n_estimators = [100, 200], max_depth = [5, 10, None], min_samples_leaf = [1, 5]. One pass for one feature set is (4 + 12) × 3 = 48 fold fits, excluding refits and any repeated searches.
+- Use the Decision 8 primary metric with the approved expanding windows. Refit preprocessing and feature filtering inside every training fold. July–December stays outside tuning and selection.
+- Save each configuration with the fixed forest seed, bounded parallelism, grids, folds, features and scoring rule. Each of the 3–5 comparisons after the benchmark asks one question and changes one factor. Save the expectation before each run. Track internal search fits separately.
