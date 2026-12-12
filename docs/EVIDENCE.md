@@ -68,3 +68,16 @@ Grouped labelled sales by sale date month using the same eligibility and prior-w
 - PLUTO 24v2 dictionary pp. 22, 29 and 35. Building area covers the lot. Total units include non-residential uses. Construction year can be approximate.
 - On 3,750 labelled development rows, 3,733 had positive bldgarea and unitstotal. Of these, 1,570 had multiple units. The other 17 of 3,750 had zero total units, so no ratio can be calculated.
 - In 107 development rows unitstotal differed from unitsres. Gross area per total unit is a lot-level average, not a measured dwelling size.
+
+### Numeric overlap · exploratory only
+
+January–June labelled sales with positive building area, positive total units and construction year between 1 and the sale year inclusive. 3,733 rows before imputation. Repeat sales retained. Pearson measures linear association on raw values. Spearman compares ranks with ties averaged.
+
+| Pair | Pearson | Spearman |
+|---|---:|---:|
+| Residential units and total units | 1.000 | 0.981 |
+| Lot area and building area | 0.999 | 0.145 |
+| Building area and area per total unit | −0.061 | 0.278 |
+| Building age and area per total unit | −0.120 | −0.108 |
+
+Rounded to three decimals. The two unit fields can differ even with a rounded correlation of 1.000. Large parcels can strongly affect raw linear correlations. These descriptive checks do not establish predictive value. Repeat any learned selection inside training folds only.

@@ -13,7 +13,7 @@ Save Parts 1–4 in root [A3.md](../A3.md). Under Part 1 include the tested comm
 
 ## [A4](https://github.com/bipin-a/aidi-1100-2026/blob/main/Assignments/Assignment4.md) · Design, implement, verify
 
-- Write spec and acceptance counts before code. Rebuild from raw inputs in one command. Explain count discrepancies. Isolate the shared lot/date feature module.
+- Write spec and acceptance counts before code. Rebuild from raw inputs in one command. Explain count discrepancies. Share lot/date calculations for age and area per total unit with A5. Use saved imputation values. Test each candidate through a controlled feature comparison.
 - Test boundary cases first. Benchmark then compare at least two models in 3–5 saved single-change runs. Save expectations before runs, configs and results. Use the [approved expanding windows](DECISIONS.md) ending in April, May and June. Fit learned steps on earlier months only. Check performance for both classes in validation.
 - Lock choice before one final holdout score. Explain predictions and revisions. For interpretation only, compare class shares and PSI on two or three numeric features with bins fixed from January–June. Save and reload the full fitted preprocessing (including imputation) and model pipeline, metadata (version, training dates, PLUTO version, ordered features, threshold if applicable) and one exact raw example with features and prediction.
 

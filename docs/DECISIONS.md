@@ -50,3 +50,10 @@ For later decisions record the date, student's choice, reason and evidence. Reco
 - Training → validation rows from [monthly counts](EVIDENCE.md) — Jan–Mar 1,820 → Apr 629, Jan–Apr 2,449 → May 662, Jan–May 3,111 → Jun 639.
 - Restrict all development to January–June. Fit learned steps on each training window only. Use later validation months for comparisons. Lock choices before refitting on all development rows and scoring July–December once.
 - Compare class proportions and PSI on two or three selected numerical features using the same bins learned from development data. Holdout findings may explain distribution shifts and never inform selection or tuning.
+
+## 2026-12-11 · Engineered candidates
+
+- Student approved approximate building age in place of raw construction year. Use proposed sale year minus yearbuilt. Treat unknown or invalid years, including future years, as missing and fill with the training-fold median valid year first.
+- Student approved lot-wide building area per total unit to distinguish similarly sized buildings with different unit counts. Include non-residential units. Avoid interpreting the ratio as the living area of a specific home.
+- For missing inputs or nonpositive unit counts, mark the ratio missing and use the training-fold median defined ratio. Follow field-specific rules for zeros.
+- Share both calculations between A4 and A5 with fitted imputation values. Evaluate each candidate in A4 chronological validation before claiming a benefit.
