@@ -62,3 +62,9 @@ Grouped labelled sales by sale date month using the same eligibility and prior-w
 | May | 662 | 364 |
 | June | 639 | 351 |
 | Total | 3,750 | 2,030 |
+
+### Engineered feature feasibility
+
+- PLUTO 24v2 dictionary pp. 22, 29 and 35. Building area covers the lot. Total units include non-residential uses. Construction year can be approximate.
+- On 3,750 labelled development rows, 3,733 had positive bldgarea and unitstotal. Of these, 1,570 had multiple units. The other 17 of 3,750 had zero total units, so no ratio can be calculated.
+- In 107 development rows unitstotal differed from unitsres. Gross area per total unit is a lot-level average, not a measured dwelling size.

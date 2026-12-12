@@ -43,3 +43,10 @@ For later decisions record the date, student's choice, reason and evidence. Reco
 - Follow each PLUTO 24v2 field definition. For yearbuilt only, treat null or zero as unknown and fill with the median known construction year from the training fold before calculating age if used. Check other zeros independently.
 - Keep all eligible high-priced comparisons because their magnitude has limited influence on the median and removing them may change labels.
 - Apply shared field rules in training and serving. Save the final development-fitted imputer with the pipeline and reuse it unchanged at prediction time.
+
+## 2026-12-11 · Validation and holdout
+
+- Student chose expanding calendar windows to mimic predicting later sales. Keep each day together without shuffling or stratifying. The observed class mix can vary over time.
+- Training → validation rows from [monthly counts](EVIDENCE.md) — Jan–Mar 1,820 → Apr 629, Jan–Apr 2,449 → May 662, Jan–May 3,111 → Jun 639.
+- Restrict all development to January–June. Fit learned steps on each training window only. Use later validation months for comparisons. Lock choices before refitting on all development rows and scoring July–December once.
+- Compare class proportions and PSI on two or three selected numerical features using the same bins learned from development data. Holdout findings may explain distribution shifts and never inform selection or tuning.
