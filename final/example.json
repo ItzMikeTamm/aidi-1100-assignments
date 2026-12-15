@@ -1,0 +1,26 @@
+{
+  "source_row": 2216,
+  "date": "2025-01-02",
+  "lot": {
+    "borough": "QN",
+    "block": "6203",
+    "lot": "42",
+    "address": "40-04 201 STREET",
+    "zipcode": "11361",
+    "bldgclass": "B1",
+    "lotarea": "3600",
+    "bldgarea": "2640",
+    "unitstotal": "2",
+    "yearbuilt": "1930"
+  },
+  "features": {
+    "zipcode": "11361",
+    "bldgclass": "B1",
+    "lotarea": 3600.0,
+    "bldgarea": 2640.0,
+    "unitstotal": 2.0,
+    "age": 95.0
+  },
+  "probability": 0.8346484471716887,
+  "class": 1
+}

@@ -1,0 +1,36 @@
+{
+  "version": "queens-rf-1.0",
+  "run": "without_ratio",
+  "model": "forest",
+  "preprocessing": "original",
+  "features": [
+    "zipcode",
+    "bldgclass",
+    "lotarea",
+    "bldgarea",
+    "unitstotal",
+    "age"
+  ],
+  "params": {
+    "model__max_depth": null,
+    "model__min_samples_leaf": 5,
+    "model__n_estimators": 200
+  },
+  "seed": 42,
+  "threshold": 0.5,
+  "training_range": [
+    "2025-01-01",
+    "2025-06-30"
+  ],
+  "pluto_version": "24v2",
+  "psi": [
+    "lotarea",
+    "bldgarea",
+    "age"
+  ],
+  "sklearn": "1.10.0",
+  "training_rows": 3750,
+  "training_sha256": "8d677939a592abdc91c5fd89d377904e2a92d183302ae0dc50e74339d4fca5c8",
+  "median_yearbuilt": 1935.0,
+  "model_sha256": "64eaebed8a0af61c4042894025398702274b67ebaf95538f019097c78ca1501e"
+}
