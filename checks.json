@@ -1,0 +1,25 @@
+{
+  "counts": {
+    "joined": 7908,
+    "labelled": 7894,
+    "development": [
+      3750,
+      2030,
+      54.1
+    ],
+    "holdout": [
+      4144,
+      2200,
+      53.1
+    ]
+  },
+  "sources": {
+    "2024_queens.xlsx": "2a4dd2e74b663a5326463a1caa60b69c8a88164600e2c62f2992121a61a128b4",
+    "2025_queens.xlsx": "98fd6174560c1d4f8e8c2ac7cf39f5125cb6f90ffd678bf19c18f28c83fe1164",
+    "nyc_pluto_24v2_csv.zip": "10d784eb19ef42d8158b6e5be2e52eac493278e92aa92da9ada5f2c28b8c959e"
+  },
+  "sha256": {
+    "development": "8d677939a592abdc91c5fd89d377904e2a92d183302ae0dc50e74339d4fca5c8",
+    "holdout": "98bb1f7540f4628f662894f21bccbdd69fed7ab9b06dbe28514c60c915406bb3"
+  }
+}
