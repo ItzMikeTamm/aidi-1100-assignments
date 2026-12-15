@@ -89,3 +89,9 @@ For later decisions record the date, student's choice, reason and evidence. Reco
 
 - Student approved the [specification and five controlled comparisons](../A4.md), including the matched-preprocessing forest to isolate model family.
 - Use January–June only. Review the recommended model before authorizing the single final evaluation.
+
+## 2026-12-15 · Frozen choice before final evaluation
+
+- Student approved the [six-feature forest](../final/selection.json) and one July–December evaluation. Selected from development evidence only. The ratio added complexity without a ranking gain.
+- Keep 200 trees, unlimited depth, minimum leaf size 5, seed 42, original numeric scales and threshold 0.50. No revisions from the holdout.
+- Use lot area, building area and age for descriptive PSI. Freeze bins from January–June before reading final outcomes.

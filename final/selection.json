@@ -1,0 +1,31 @@
+{
+  "version": "queens-rf-1.0",
+  "run": "without_ratio",
+  "model": "forest",
+  "preprocessing": "original",
+  "features": [
+    "zipcode",
+    "bldgclass",
+    "lotarea",
+    "bldgarea",
+    "unitstotal",
+    "age"
+  ],
+  "params": {
+    "model__max_depth": null,
+    "model__min_samples_leaf": 5,
+    "model__n_estimators": 200
+  },
+  "seed": 42,
+  "threshold": 0.5,
+  "training_range": [
+    "2025-01-01",
+    "2025-06-30"
+  ],
+  "pluto_version": "24v2",
+  "psi": [
+    "lotarea",
+    "bldgarea",
+    "age"
+  ]
+}
