@@ -117,10 +117,11 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("config", type=Path)
     args = parser.parse_args()
-    config = json.loads(args.config.read_text(encoding="utf8"))
+    config_text = args.config.read_text(encoding="utf8")
+    config = json.loads(config_text)
     with threadpool_limits(limits=1):
         result = run(config)
-    result["config_sha256"] = digest(args.config)
+    result["config_sha256"] = hashlib.sha256(config_text.encode("utf8")).hexdigest()
     output = args.config.with_suffix(".result.json")
     print(config["name"], result["best"], result["mean_brier"])
     if output.exists():
