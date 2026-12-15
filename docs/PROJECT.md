@@ -2,9 +2,9 @@
 
 ## Resume
 
-A3 · Recording and submission. [Report](../A3.md) Parts 1–4 drafted from [student decisions](DECISIONS.md) and [data checks](EVIDENCE.md). Walk test at 5935487 led to c3668f3. Both skills passed structural validation.
+A3 submitted. A4 Part 1 · Review the [draft specification and five comparisons](../A4.md) before implementation. Student decision pending on the extra forest control and two feature tests. No A4 experiments or holdout scoring yet.
 
-Next rehearse the demo and check student understanding. Confirm recording and submission separately. Require explicit permission before pushing or changing visibility. Start A4 only on student instruction.
+After approval, follow the [A4 workflow](WORKFLOW.md), [decisions](DECISIONS.md) and [source checks](EVIDENCE.md). Keep the July–December evaluation separate from all development reruns. Ask before pushing.
 
 ## Later use
 
