@@ -1,0 +1,39 @@
+{
+  "name": "without_age",
+  "reference": "rf7",
+  "question": "Does building age improve ranking?",
+  "expectation": "Removing age may slightly hurt ranking if it captures information beyond class.",
+  "model": "forest",
+  "preprocessing": "original",
+  "features": [
+    "zipcode",
+    "bldgclass",
+    "lotarea",
+    "bldgarea",
+    "unitstotal",
+    "area_per_unit"
+  ],
+  "validation_months": [
+    4,
+    5,
+    6
+  ],
+  "seed": 42,
+  "workers": 4,
+  "threshold": 0.5,
+  "grid": {
+    "n_estimators": [
+      100,
+      200
+    ],
+    "max_depth": [
+      5,
+      10,
+      null
+    ],
+    "min_samples_leaf": [
+      1,
+      5
+    ]
+  }
+}

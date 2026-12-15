@@ -84,3 +84,8 @@ For later decisions record the date, student's choice, reason and evidence. Reco
 - Check ROC AUC and Brier score when enough verified outcomes have valid labels and both classes are represented. Investigate persistent changes before considering retraining.
 - In A4 explain the selected model’s class 1 probabilities with SHAP. Use representative development data for the background. Explain individual contributions in plain language and summarize overall feature influence. Contributions describe the model without establishing causation.
 - Keep production monitoring conceptual unless explicitly required. No dashboard or automatic retraining.
+
+## 2026-12-15 · A4 experiment design
+
+- Student approved the [specification and five controlled comparisons](../A4.md), including the matched-preprocessing forest to isolate model family.
+- Use January–June only. Review the recommended model before authorizing the single final evaluation.

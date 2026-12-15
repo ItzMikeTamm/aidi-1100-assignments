@@ -1,0 +1,117 @@
+{
+  "development_sha256": "8d677939a592abdc91c5fd89d377904e2a92d183302ae0dc50e74339d4fca5c8",
+  "best": {
+    "params": {},
+    "mean_auc": 0.5,
+    "auc": [
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  "mean_brier": 0.247688594,
+  "folds": [
+    {
+      "month": 4,
+      "train": 1820,
+      "validation": 629,
+      "auc": 0.5,
+      "brier": 0.247722369,
+      "confusion": [
+        [
+          0,
+          282
+        ],
+        [
+          0,
+          347
+        ]
+      ],
+      "rows_sha256": "db6079c84ee54a600abb8e181c30bf81d8e199f46793b89c28e69a58c974a9e2",
+      "probability_sha256_12dp": "87c1d298a05ceed71f9543fe06e8b09a72c7797216ad64f91b958912e4b0e216",
+      "training_correlations_to_review": {
+        "lotarea/bldgarea": {
+          "pearson": 0.999968
+        },
+        "lotarea/unitstotal": {
+          "pearson": 0.999957
+        },
+        "bldgarea/unitstotal": {
+          "pearson": 0.999979
+        }
+      }
+    },
+    {
+      "month": 5,
+      "train": 2449,
+      "validation": 662,
+      "auc": 0.5,
+      "brier": 0.247681366,
+      "confusion": [
+        [
+          0,
+          298
+        ],
+        [
+          0,
+          364
+        ]
+      ],
+      "rows_sha256": "1779a8450e81766d5f897d414b642bf1c28b38082e70c52990040e97368cdcdf",
+      "probability_sha256_12dp": "19d8905e062975c7b0ee651476df6f10a44302fdb20022d0756b168690ada28b",
+      "training_correlations_to_review": {
+        "lotarea/bldgarea": {
+          "pearson": 0.999969
+        },
+        "lotarea/unitstotal": {
+          "pearson": 0.999961
+        },
+        "bldgarea/unitstotal": {
+          "pearson": 0.999978
+        }
+      }
+    },
+    {
+      "month": 6,
+      "train": 3111,
+      "validation": 639,
+      "auc": 0.5,
+      "brier": 0.247662047,
+      "confusion": [
+        [
+          0,
+          288
+        ],
+        [
+          0,
+          351
+        ]
+      ],
+      "rows_sha256": "f48c83f573bb4e33b5226c59058cdc4344a9b0463fc512c9e68a6c1a2637dd05",
+      "probability_sha256_12dp": "4088e9270cc952b4ad874f870b3f360c939452944e7b8033614d77a5410f1dcf",
+      "training_correlations_to_review": {
+        "lotarea/bldgarea": {
+          "pearson": 0.999206
+        },
+        "lotarea/unitstotal": {
+          "pearson": 0.999137
+        },
+        "bldgarea/unitstotal": {
+          "pearson": 0.999978
+        }
+      }
+    }
+  ],
+  "search": [
+    {
+      "params": {},
+      "mean_auc": 0.5,
+      "auc": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "config_sha256": "4d6c92514e464b24efef1715d490c7e569e650153d39a8fc481935c3bc26b2df"
+}

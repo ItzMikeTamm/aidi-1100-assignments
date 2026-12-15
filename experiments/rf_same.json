@@ -1,0 +1,40 @@
+{
+  "name": "rf_same",
+  "reference": "lr7",
+  "question": "Do tree interactions help on the same transformed inputs?",
+  "expectation": "Interactions between size, class and location may improve ranking.",
+  "model": "forest",
+  "preprocessing": "log_scaled",
+  "features": [
+    "zipcode",
+    "bldgclass",
+    "lotarea",
+    "bldgarea",
+    "unitstotal",
+    "age",
+    "area_per_unit"
+  ],
+  "validation_months": [
+    4,
+    5,
+    6
+  ],
+  "seed": 42,
+  "workers": 4,
+  "threshold": 0.5,
+  "grid": {
+    "n_estimators": [
+      100,
+      200
+    ],
+    "max_depth": [
+      5,
+      10,
+      null
+    ],
+    "min_samples_leaf": [
+      1,
+      5
+    ]
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "development_sha256": "8d677939a592abdc91c5fd89d377904e2a92d183302ae0dc50e74339d4fca5c8",
+  "best": {
+    "params": {
+      "model__C": 1
+    },
+    "mean_auc": 0.765800506,
+    "auc": [
+      0.760791587,
+      0.776499926,
+      0.760110003
+    ]
+  },
+  "mean_brier": 0.195530058,
+  "folds": [
+    {
+      "month": 4,
+      "train": 1820,
+      "validation": 629,
+      "auc": 0.760791587,
+      "brier": 0.196473156,
+      "confusion": [
+        [
+          170,
+          112
+        ],
+        [
+          89,
+          258
+        ]
+      ],
+      "rows_sha256": "db6079c84ee54a600abb8e181c30bf81d8e199f46793b89c28e69a58c974a9e2",
+      "probability_sha256_12dp": "fb16d2b960ce4914945940da3a1db9e1725703f2c861962bec5cff681c81e59f",
+      "training_correlations_to_review": {
+        "lotarea/bldgarea": {
+          "pearson": 0.999968
+        },
+        "lotarea/unitstotal": {
+          "pearson": 0.999957
+        },
+        "bldgarea/unitstotal": {
+          "pearson": 0.999979
+        }
+      }
+    },
+    {
+      "month": 5,
+      "train": 2449,
+      "validation": 662,
+      "auc": 0.776499926,
+      "brier": 0.191371995,
+      "confusion": [
+        [
+          198,
+          100
+        ],
+        [
+          94,
+          270
+        ]
+      ],
+      "rows_sha256": "1779a8450e81766d5f897d414b642bf1c28b38082e70c52990040e97368cdcdf",
+      "probability_sha256_12dp": "2293bb8dac4f4ddbd4737a40abf934820b3b81d12c869f70ca9e2062326d3d0c",
+      "training_correlations_to_review": {
+        "lotarea/bldgarea": {
+          "pearson": 0.999969
+        },
+        "lotarea/unitstotal": {
+          "pearson": 0.999961
+        },
+        "bldgarea/unitstotal": {
+          "pearson": 0.999978
+        }
+      }
+    },
+    {
+      "month": 6,
+      "train": 3111,
+      "validation": 639,
+      "auc": 0.760110003,
+      "brier": 0.198745022,
+      "confusion": [
+        [
+          199,
+          89
+        ],
+        [
+          93,
+          258
+        ]
+      ],
+      "rows_sha256": "f48c83f573bb4e33b5226c59058cdc4344a9b0463fc512c9e68a6c1a2637dd05",
+      "probability_sha256_12dp": "34d9459a58cea30802691c445ae4a538808bb51a9535df4416922576c29f3968",
+      "training_correlations_to_review": {
+        "lotarea/bldgarea": {
+          "pearson": 0.999206
+        },
+        "lotarea/unitstotal": {
+          "pearson": 0.999137
+        },
+        "bldgarea/unitstotal": {
+          "pearson": 0.999978
+        }
+      }
+    }
+  ],
+  "search": [
+    {
+      "params": {
+        "model__C": 0.01
+      },
+      "mean_auc": 0.742601652,
+      "auc": [
+        0.744900566,
+        0.758486061,
+        0.724418329
+      ]
+    },
+    {
+      "params": {
+        "model__C": 0.1
+      },
+      "mean_auc": 0.762659348,
+      "auc": [
+        0.759708341,
+        0.774075337,
+        0.754194365
+      ]
+    },
+    {
+      "params": {
+        "model__C": 1
+      },
+      "mean_auc": 0.765800506,
+      "auc": [
+        0.760791587,
+        0.776499926,
+        0.760110003
+      ]
+    },
+    {
+      "params": {
+        "model__C": 10
+      },
+      "mean_auc": 0.765567115,
+      "auc": [
+        0.760086455,
+        0.772775463,
+        0.763839427
+      ]
+    }
+  ],
+  "config_sha256": "e9aa9f505323b0b587bc32d43dc3efa5e4afb1fec3720246ea33626aebe8949d"
+}

@@ -1,0 +1,33 @@
+{
+  "name": "lr7",
+  "reference": "prior",
+  "question": "Do property features improve ranking?",
+  "expectation": "Size and type should help separate properties above and below their local median.",
+  "model": "logistic",
+  "preprocessing": "log_scaled",
+  "features": [
+    "zipcode",
+    "bldgclass",
+    "lotarea",
+    "bldgarea",
+    "unitstotal",
+    "age",
+    "area_per_unit"
+  ],
+  "validation_months": [
+    4,
+    5,
+    6
+  ],
+  "seed": 42,
+  "workers": 4,
+  "threshold": 0.5,
+  "grid": {
+    "C": [
+      0.01,
+      0.1,
+      1,
+      10
+    ]
+  }
+}

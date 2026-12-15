@@ -1,0 +1,26 @@
+{
+  "name": "prior",
+  "reference": null,
+  "question": "How well does the training class proportion rank homes?",
+  "expectation": "Scores tie within each validation month, giving AUC 0.50.",
+  "model": "prior",
+  "preprocessing": "log_scaled",
+  "features": [
+    "zipcode",
+    "bldgclass",
+    "lotarea",
+    "bldgarea",
+    "unitstotal",
+    "age",
+    "area_per_unit"
+  ],
+  "validation_months": [
+    4,
+    5,
+    6
+  ],
+  "seed": 42,
+  "workers": 4,
+  "threshold": 0.5,
+  "grid": {}
+}

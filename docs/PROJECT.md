@@ -2,9 +2,9 @@
 
 ## Resume
 
-A3 submitted. A4 Part 1 · Review the [draft specification and five comparisons](../A4.md) before implementation. Student decision pending on the extra forest control and two feature tests. No A4 experiments or holdout scoring yet.
+A3 submitted. A4 Parts 2–3 verified. [Checks](../checks.json) matched twice. Six [development runs](../experiments/) replayed successfully. Student review pending on [the six-feature forest recommendation](../A4.md). No final model refit or holdout scoring.
 
-After approval, follow the [A4 workflow](WORKFLOW.md), [decisions](DECISIONS.md) and [source checks](EVIDENCE.md). Keep the July–December evaluation separate from all development reruns. Ask before pushing.
+Wait for model choice and explicit release of the final evaluation. Keep July–December out of tuning. After approval, complete Part 4 interpretation, Part 5 handoff and recording preparation. Ask before pushing.
 
 ## Later use
 
