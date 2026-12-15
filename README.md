@@ -27,3 +27,10 @@ uv run --locked python experiment.py experiments/without_ratio.json
 - Each command after the tests replays one [A4 comparison](A4.md) independently. Existing results are checked and preserved. For a new comparison, use a new filename.
 - Saved results include every grid score, best settings, per-month scores, row and probability fingerprints, and confusion matrices with actual rows and predicted columns in 0, 1 order. A probability of at least 0.50 flags a home.
 - Replays check scores to nine decimals and probabilities rounded to twelve. Use the locked environment. Floating-point differences across platforms may trigger a mismatch.
+
+## Handoff verification
+
+- From the repository root, run `uv run --locked python verify_handoff.py`. Only the saved handoff and shared module are needed. The check loads the trusted local pipeline, compares its checksum and settings, and reconstructs the example from raw fields.
+- [Final results](final/holdout.json) are already recorded. The one-time evaluation script refuses a second run while that report exists. Use the report for review and demonstration.
+- [fit_final.py](fit_final.py) records the development refit procedure. Preserve the submitted artifacts. For independent refitting use a separate copy after rebuilding the data. [explain.py](explain.py) computes SHAP using development rows only.
+- [Audit and recording cues](docs/A4-audit.md) · [Final report](A4.md)

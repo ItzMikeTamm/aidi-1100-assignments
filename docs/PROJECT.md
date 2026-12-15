@@ -2,10 +2,10 @@
 
 ## Resume
 
-A3 submitted. A4 Parts 2–3 verified. [Checks](../checks.json) matched twice. Six [development runs](../experiments/) replayed successfully. Student review pending on [the six-feature forest recommendation](../A4.md). No final model refit or holdout scoring.
+A3 submitted. A4 Parts 1–5 completed locally. [Final report](../A4.md) and [audit](A4-audit.md). The approved holdout evaluation is complete. Use the saved report for all future reviews. Never score it again or use it to adjust the model.
 
-Wait for model choice and explicit release of the final evaluation. Keep July–December out of tuning. After approval, complete Part 4 interpretation, Part 5 handoff and recording preparation. Ask before pushing.
+Next action is student review and recording. Ask before pushing. Start A5 only on explicit instruction.
 
 ## Later use
 
-Read the [phase checks](WORKFLOW.md) and [glossary](GLOSSARY.md) as needed. Keep July–December out of selection. Use the seven Part 4 inputs as candidates. Monitoring stays conceptual.
+Read [workflow](WORKFLOW.md), [decisions](DECISIONS.md) and [glossary](GLOSSARY.md) as needed. Import features.py and select the six ordered fields in [metadata](../final/metadata.json). Verify with the [saved example](../final/example.json). Preserve the existing Assignment 2 app. Monitoring remains conceptual.

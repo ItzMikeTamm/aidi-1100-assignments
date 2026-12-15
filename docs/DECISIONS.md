@@ -95,3 +95,7 @@ For later decisions record the date, student's choice, reason and evidence. Reco
 - Student approved the [six-feature forest](../final/selection.json) and one July–December evaluation. Selected from development evidence only. The ratio added complexity without a ranking gain.
 - Keep 200 trees, unlimited depth, minimum leaf size 5, seed 42, original numeric scales and threshold 0.50. No revisions from the holdout.
 - Use lot area, building area and age for descriptive PSI. Freeze bins from January–June before reading final outcomes.
+
+### Outcome
+
+- Completed one [final evaluation](../final/holdout.json) after saving the fitted model in 138d9a0. Keep the approved configuration and threshold. Use only the recorded metrics for further review.

@@ -1,0 +1,1 @@
+PASS queens-rf-1.0 {'zipcode': '11361', 'bldgclass': 'B1', 'lotarea': 3600.0, 'bldgarea': 2640.0, 'unitstotal': 2.0, 'age': 95.0} 0.8346484471716887 1
