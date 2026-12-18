@@ -1,0 +1,34 @@
+docker version --format {{.Server.Version}}
+29.10.2
+docker build -t queens-a5 .
+#14 exporting manifest sha256:4898dba57542dc08f521074d06071289f2be1e592e8ca6d7ca58dc8e3f22ef6f done
+#14 naming to docker.io/library/queens-a5:latest done
+docker run -d --rm -p 127.0.0.1::8000 queens-a5
+docker port 1be45864adeac9649ef2564c254cf3b4289f251396aeb1bedcc9b8c5ca4943c2 8000/tcp
+127.0.0.1:53858
+POST /predict 200 {'probability': 0.8346484471716887, 'class': 1, 'model_version': 'queens-rf-1.0', 'pluto_version': '24v2', 'bbl': '4062030042'}
+POST /predict 404 {'detail': 'No Queens lot found. Check the street number, name and ZIP.'}
+POST /predict 409 {'detail': 'Multiple Queens lots match. Add a ZIP or check the full address.'}
+POST /predict 422 {'detail': 'Use a valid 2025 sale date in YYYY-MM-DD format.'}
+docker exec 1be45864adeac9649ef2564c254cf3b4289f251396aeb1bedcc9b8c5ca4943c2 python -m unittest -v test_serving
+test_reject_and_repeat (test_serving.ImportTests.test_reject_and_repeat) ... ok
+test_add (test_serving.ServingTests.test_add) ... ok
+test_feature_parity (test_serving.ServingTests.test_feature_parity) ... ok
+test_invalid_dates (test_serving.ServingTests.test_invalid_dates) ... ok
+test_missing_year (test_serving.ServingTests.test_missing_year) ... ok
+test_problem_addresses (test_serving.ServingTests.test_problem_addresses) ... ok
+test_saved_prediction (test_serving.ServingTests.test_saved_prediction) ... ok
+Ran 7 tests in 1.709s
+OK
+docker exec -e API_URL=http://127.0.0.1:8000 1be45864adeac9649ef2564c254cf3b4289f251396aeb1bedcc9b8c5ca4943c2 python -m unittest -v test_serving
+test_reject_and_repeat (test_serving.ImportTests.test_reject_and_repeat) ... ok
+test_add (test_serving.ServingTests.test_add) ... ok
+test_feature_parity (test_serving.ServingTests.test_feature_parity) ... ok
+test_invalid_dates (test_serving.ServingTests.test_invalid_dates) ... ok
+test_missing_year (test_serving.ServingTests.test_missing_year) ... ok
+test_problem_addresses (test_serving.ServingTests.test_problem_addresses) ... ok
+test_saved_prediction (test_serving.ServingTests.test_saved_prediction) ... ok
+Ran 7 tests in 1.710s
+OK
+docker stop 1be45864adeac9649ef2564c254cf3b4289f251396aeb1bedcc9b8c5ca4943c2
+PASS: four host requests and both container test suites

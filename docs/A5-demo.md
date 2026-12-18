@@ -2,29 +2,45 @@
 
 [Official brief](https://github.com/bipin-a/aidi-1100-2026/blob/main/Assignments/Assignment5.md) · [Specification](../A5.md)
 
-## Rubric checkpoint
+## Rubric audit
 
 | Area | Evidence | Status |
 |---|---|---|
 | Specification and decisions · 30% | Spec before implementation, four exact examples, A4 change, SQLite, rebuild policy and image packaging | Documented |
-| Verification · 30% | Six ordered values and prediction, malformed inputs, reject reason, duplicate prevention, original route | Seven local tests passed. Container tests pending |
-| Implementation · 20% | PLUTO → SQLite → lookup → shared module → saved pipeline → HTTP | Windows HTTP passed. Docker run pending |
+| Verification · 30% | Six ordered values and prediction, malformed inputs, reject reason, duplicate prevention, original route | Seven tests passed locally and in both container modes |
+| Implementation · 20% | PLUTO → SQLite → lookup → shared module → saved pipeline → HTTP | Docker build, run and all four host requests passed |
 | Explanation · 20% | Student shows screen, voice and face in eight minutes or less | Recording pending |
+
+### Evidence by part
+
+- Part 1 — [A5.md](../A5.md) committed at 35cbaca before implementation. Four exact request and response pairs, exclusions, date scope and A4 feature change.
+- Part 2 — [import_lots.py](../import_lots.py) validates the schema and writes rejects with reasons. Identical rebuild hashes, 323,917 unique BBLs, 777 source rejects and one injected reject. New releases require compatibility checks.
+- Parts 3–4 — [prediction.py](../prediction.py) reads indexed SQLite, calls the shared feature module and uses metadata order. [assignment2.py](../assignment2.py) keeps /add. Local HTTP returned the exact 200, 404, 409 and 422 bodies in the spec.
+- Part 5 — [test_serving.py](../test_serving.py) checks six exact values, prediction, missing year, API contract and repeat imports. [Docker checker](../check_docker.py) also compares live host responses directly with A5.md.
+
+### Docker evidence
+
+- [Selected output from the successful run](A5-docker.txt) shows the build command, container, four host responses and two passing seven-test suites.
+- The checker used a temporary loopback port and stopped the container. The recording uses port 8000 for convenience.
+- Starlette warned about future TestClient changes. The locked environment passed both TestClient and live HTTP checks.
 
 ## Before recording
 
-Use PowerShell at the repo root. Keep the [24v2 archive](../docs/EVIDENCE.md) in `data/raw/nyc_pluto_24v2_csv.zip`. Start Docker Desktop. Build ahead of time to save recording time.
+Open PowerShell in the course repository. Keep the [24v2 archive](../docs/EVIDENCE.md) in `data/raw/nyc_pluto_24v2_csv.zip`. Start Docker Desktop. The verified image is ready. Use the setup commands below only if rebuilding before recording.
 
 ```powershell
+Set-Location "$env:USERPROFILE\AIDI-1100\aidi-1100-assignments"
 docker version
 uv run --locked python import_lots.py --demo
 uv run --locked python -m unittest -v test_serving
-docker build -t queens-a5 .
+python check_docker.py
 ```
+
+The checker runs `docker build -t queens-a5 .`, uses a temporary local port and stops its own container. Confirm the last line in `data/derived/docker-check.txt` says PASS. Keep the image for recording.
 
 ## 0:00–2:00 · Show validation and repeatability
 
-Show the schema and validation in import_lots.py. Identify the negative area, rejection reason and matching counts and hashes.
+From the course repo, show A5.md and import_lots.py. Point out the BBL key, the rejected negative lot area and the identical hashes. Expect 323,917 accepted and 778 rejected including DEMO.
 
 ```powershell
 uv run --locked python import_lots.py --demo
@@ -45,7 +61,7 @@ docker logs queens-demo
 
 ## 3:00–5:00 · Show HTTP results
 
-Show assignment2.py and A5.md. Compare the saved response and explain why two lots require clarification.
+Show assignment2.py and A5.md. Expect class 1, probability about 0.83465 and BBL 4062030042. The second request gives 409 because the street occurs in two ZIPs.
 
 ```powershell
 $uri = 'http://127.0.0.1:8000/predict'
@@ -57,7 +73,7 @@ $body | ConvertTo-Json -Compress | curl.exe -i -H 'Content-Type: application/jso
 
 ## 5:00–7:40 · Show parity and tests
 
-Show prediction.py, features.py and final/example.json. Trace the six inputs, saved threshold and exact prediction. The second command runs HTTP checks against the live server inside the container.
+Show prediction.py, features.py and final/example.json. Explain why average area per unit was dropped after A4. Trace the six inputs, saved threshold and exact prediction. The second command runs HTTP checks against the live server inside the container.
 
 ```powershell
 docker exec queens-demo python -m unittest -v test_serving

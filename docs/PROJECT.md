@@ -1,5 +1,5 @@
 # Resume · Assignment 5
 
-Approved [spec](../A5.md) in 35cbaca before code. SQLite import, exact A4 parity and seven local tests passed including live HTTP. A3 and A4 have pre-existing line-ending flags only. Keep the holdout closed and preserve final/.
+[Specification](../A5.md) committed before implementation. SQLite rebuilds, rejection, A4 parity and Windows HTTP tests passed. [Docker evidence](A5-docker.txt) confirms four host requests, seven in-container tests and seven live-server checks. The checker stopped its temporary container. Image queens-a5 is ready for the recording.
 
-Windows reported a pending reboot after Docker and WSL installation. Docker Desktop exited during startup. Next verify Docker server availability, then build, run, exercise endpoints and run tests in the container per [demo](A5-demo.md). Record real outcomes, finish the audit and commit locally. Ask before pushing.
+Next use the [rubric audit and video guide](A5-demo.md). Student recording and explicit GitHub push approval are pending. Preserve the prior assignments, frozen model and recorded holdout results.

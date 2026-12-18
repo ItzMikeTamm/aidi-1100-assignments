@@ -34,3 +34,9 @@ uv run --locked python experiment.py experiments/without_ratio.json
 - [Final results](final/holdout.json) are already recorded. The one-time evaluation script refuses a second run while that report exists. Use the report for review and demonstration.
 - [fit_final.py](fit_final.py) records the development refit procedure. Preserve the submitted artifacts. For independent refitting use a separate copy after rebuilding the data. [explain.py](explain.py) computes SHAP using development rows only.
 - [Audit and recording cues](docs/A4-audit.md) · [Final report](A4.md)
+
+## Assignment 5
+
+- [Specification and results](A5.md) · [Docker evidence](docs/A5-docker.txt) · [Rubric audit and video commands](docs/A5-demo.md)
+- With Docker Desktop running, save [PLUTO 24v2](https://s-media.nyc.gov/agencies/dcp/assets/files/zip/data-tools/bytes/pluto/nyc_pluto_24v2_csv.zip) as `data/raw/nyc_pluto_24v2_csv.zip`. From the repository root run `uv run --locked python import_lots.py --demo`, then `python check_docker.py`.
+- Start the verified image with `docker run --rm -p 127.0.0.1:8000:8000 queens-a5`. Open http://127.0.0.1:8000/docs to try the requests.
