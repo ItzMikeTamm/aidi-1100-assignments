@@ -1,11 +1,5 @@
-# Project status
+# Resume · Assignment 5
 
-## Resume
+Approved [spec](../A5.md) in 35cbaca before code. SQLite import, exact A4 parity and seven local tests passed including live HTTP. A3 and A4 have pre-existing line-ending flags only. Keep the holdout closed and preserve final/.
 
-A4 published at ae26280. A5 Part 1 · [Specification](../A5.md) drafted before implementation. PLUTO address examples checked against 24v2. Await student approval of storage, API and Docker packaging. Docker CLI and WSL unavailable at initial check.
-
-Next implement the approved import and acceptance tests. Keep the holdout closed and reuse the frozen A4 handoff. Obtain permission before publishing A5.
-
-## Later use
-
-Read [workflow](WORKFLOW.md), [decisions](DECISIONS.md) and [glossary](GLOSSARY.md) as needed. Import features.py and select the six ordered fields in [metadata](../final/metadata.json). Verify with the [saved example](../final/example.json). Preserve the existing Assignment 2 app. Monitoring remains conceptual.
+Windows reported a pending reboot after Docker and WSL installation. Docker Desktop exited during startup. Next verify Docker server availability, then build, run, exercise endpoints and run tests in the container per [demo](A5-demo.md). Record real outcomes, finish the audit and commit locally. Ask before pushing.

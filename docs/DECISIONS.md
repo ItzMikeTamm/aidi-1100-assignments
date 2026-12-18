@@ -99,3 +99,9 @@ For later decisions record the date, student's choice, reason and evidence. Reco
 ### Outcome
 
 - Completed one [final evaluation](../final/holdout.json) after saving the fitted model in 138d9a0. Keep the approved configuration and threshold. Use only the recorded metrics for further review.
+
+## 2026-12-18 · A5 design
+
+- Student approved SQLite for indexed address lookup, validated rebuilds, PLUTO-only inference, and shipping the clean snapshot and frozen pipeline in the image.
+- Support real 2025 calendar dates. A3 specifies a 2025 example. A5 leaves the supported year to the project. Restricting the year preserves the fitted age interpretation.
+- Preserve house-number hyphens, normalize common suffixes and use optional ZIP for disambiguation. Return 404 for missing, 409 for ambiguous and 422 for invalid requests.
