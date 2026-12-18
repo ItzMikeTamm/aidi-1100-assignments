@@ -2,9 +2,9 @@
 
 ## Resume
 
-A3 submitted. A4 Parts 1–5 completed locally. [Final report](../A4.md) and [audit](A4-audit.md). The approved holdout evaluation is complete. Use the saved report for all future reviews. Never score it again or use it to adjust the model.
+A4 published at ae26280. A5 Part 1 · [Specification](../A5.md) drafted before implementation. PLUTO address examples checked against 24v2. Await student approval of storage, API and Docker packaging. Docker CLI and WSL unavailable at initial check.
 
-Next action is student review and recording. Ask before pushing. Start A5 only on explicit instruction.
+Next implement the approved import and acceptance tests. Keep the holdout closed and reuse the frozen A4 handoff. Obtain permission before publishing A5.
 
 ## Later use
 
